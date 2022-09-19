@@ -5,3 +5,4 @@
 * cd to move directories
 * ls to list items in the current directory, with ls -la to show hidden files
 * mkdir to make a new directory
+* Use nmtui to change networking settings easily
