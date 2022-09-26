@@ -1,0 +1,2 @@
+* Go to /etc/ssh/sshd_config, and edit the PermitRootLogin option to no. Reboot the ssh daemon, and it should block ssh root logins
+* Make sure to do this on all linux based servers! Don't leave them open!
